@@ -1,0 +1,523 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Ritche Mae Cuizon – Python Developer & CS Student at NORSU. Portfolio showcasing skills, certifications, and projects.">
+    <title>Ritche Mae Cuizon | Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@300;400;500;600&family=Dancing+Script:wght@600;700&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{% static 'main/css/style.css' %}">
+</head>
+<body>
+
+<!-- Floating particles -->
+<div class="particles" id="particles"></div>
+
+<!-- Cursor glow -->
+<div class="cursor-glow" id="cursorGlow"></div>
+
+<!-- Page loader -->
+<div class="page-loader" id="pageLoader">
+    <div class="loader-inner">
+        <span class="brand-script loader-brand">Ritche Mae</span>
+        <div class="loader-bar"><div class="loader-fill"></div></div>
+    </div>
+</div>
+
+<!-- NAVBAR -->
+<nav class="navbar" id="navbar">
+    <div class="nav-brand">
+        <span class="brand-script">Ritche Mae</span>
+    </div>
+    <ul class="nav-links">
+        <li><a href="#home"          class="nav-link active">Home</a></li>
+        <li><a href="#about"         class="nav-link">About</a></li>
+        <li><a href="#skills"        class="nav-link">Skills</a></li>
+        <li><a href="#projects"      class="nav-link">Projects</a></li>
+        <li><a href="#certifications" class="nav-link">Certifications</a></li>
+        <li><a href="#contact"       class="nav-link">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode" title="Toggle dark mode">🌙</button>
+        <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+            <span></span><span></span><span></span>
+        </button>
+    </div>
+</nav>
+
+<!-- Mobile menu -->
+<div class="mobile-menu" id="mobileMenu">
+    <button class="mob-close" id="mobClose">✕</button>
+    <div class="mob-header">
+        <span class="brand-script">Ritche Mae</span>
+        <p>Python Developer · NORSU</p>
+    </div>
+    <ul>
+        <li><a href="#home"          class="mob-link">🏠 Home</a></li>
+        <li><a href="#about"         class="mob-link">👩‍💻 About</a></li>
+        <li><a href="#skills"        class="mob-link">🛠 Skills</a></li>
+        <li><a href="#projects"      class="mob-link">📂 Projects</a></li>
+        <li><a href="#certifications" class="mob-link">🏆 Certifications</a></li>
+        <li><a href="#contact"       class="mob-link">💌 Contact</a></li>
+    </ul>
+</div>
+<div class="mob-overlay" id="mobOverlay"></div>
+
+<!-- HERO -->
+<section class="hero" id="home">
+    <div class="hero-bg-shapes">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+        <div class="shape shape-3"></div>
+        <div class="shape shape-4"></div>
+    </div>
+    <div class="hero-content">
+        <div class="hero-text" data-animate="fadeLeft">
+            <p class="hero-greeting">Hello , I'm</p>
+            <h1 class="hero-name">
+                Ritche Mae<br>
+                <span class="surname">Cuizon</span>
+            </h1>
+            <p class="hero-role">
+                <span class="typed-prefix">I love </span>
+                <span class="typed-text" id="typedText"></span><span class="typed-cursor">|</span>
+            </p>
+            <p class="hero-sub">📍 Negros Oriental State University</p>
+            <div class="hero-badges">
+                <span class="badge">🐍 Python</span>
+                <span class="badge">🌐 Django</span>
+                <span class="badge">💻 Web Dev</span>
+                <span class="badge">🎓 CS Student</span>
+            </div>
+            <div class="hero-cta">
+                <a href="#contact" class="btn-primary">Get In Touch 💌</a>
+                <a href="#projects" class="btn-ghost">View Projects ✨</a>
+            </div>
+        </div>
+        <div class="hero-image" data-animate="fadeRight">
+            <div class="image-frame">
+                <div class="image-decoration dec-1"></div>
+                <div class="image-decoration dec-2"></div>
+                <div class="image-decoration dec-3"></div>
+                <img src="{% static 'main/images/profile.jpg' %}" alt="Ritche Mae Cuizon" class="profile-img">
+                <div class="image-badge">🎓 NORSU Student</div>
+                <div class="image-badge-2">🐍 Python Dev</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Stats row -->
+    <div class="hero-stats" data-animate="fadeUp">
+        <div class="stat-item">
+            <span class="stat-num" data-target="2">0</span><span class="stat-suffix">+</span>
+            <span class="stat-label">Certifications</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+            <span class="stat-num" data-target="3">0</span><span class="stat-suffix">+</span>
+            <span class="stat-label">Projects Built</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+            <span class="stat-num" data-target="6">0</span><span class="stat-suffix">+</span>
+            <span class="stat-label">Skills Learned</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+            <span class="stat-num" data-target="100">0</span><span class="stat-suffix">%</span>
+            <span class="stat-label">Passion & Drive</span>
+        </div>
+    </div>
+
+    <div class="scroll-indicator">
+        <span>Scroll Down</span>
+        <div class="scroll-arrow"></div>
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+    <div class="section-header" data-animate="fadeUp">
+        <p class="section-tag">Who I Am</p>
+        <h2 class="section-title">About <span class="highlight">Me</span></h2>
+        <div class="title-deco"></div>
+    </div>
+    <div class="about-wrapper">
+        <div class="about-bio" data-animate="fadeLeft">
+            <p class="bio-text">
+                Hi! I'm <strong>Ritche Mae Cuizon</strong>, a passionate Computer Science student at
+                <strong>Negros Oriental State University (NORSU)</strong> in the Philippines. 🌺
+            </p>
+            <p class="bio-text">
+                I discovered my love for coding through <strong>Python</strong> - its elegant syntax and
+                endless possibilities captivated me. I'm now exploring the world of
+                <strong>web development with Django</strong>, building real projects that solve real problems.
+            </p>
+            <p class="bio-text">
+                When I'm not coding, I'm always learning something new - whether it's a new framework,
+                a design pattern, or a creative solution. I believe in the power of technology to make life
+                better and more beautiful. 💕
+            </p>
+            <div class="bio-pills">
+                <span class="pill">🌸 Detail-Oriented</span>
+                <span class="pill">💡 Problem Solver</span>
+                <span class="pill">📚 Continuous Learner</span>
+                <span class="pill">🤝 Team Player</span>
+            </div>
+        </div>
+        <div class="about-cards" data-animate="fadeRight">
+            <div class="about-card">
+                <div class="card-icon">🎓</div>
+                <h3>Education</h3>
+                <p>BS Computer Science / IT at <strong>NORSU</strong> - Negros Oriental State University, Philippines.</p>
+            </div>
+            <div class="about-card">
+                <div class="card-icon">🐍</div>
+                <h3>Coding</h3>
+                <p>Hands-on Python development - scripts, automation, web apps, and hands-on Django projects.</p>
+            </div>
+            <div class="about-card">
+                <div class="card-icon">🌸</div>
+                <h3>Goal</h3>
+                <p>To become a professional <strong>full-stack developer</strong> - building beautiful, impactful apps.</p>
+            </div>
+            <div class="about-card">
+                <div class="card-icon">📍</div>
+                <h3>Location</h3>
+                <p>Based in <strong>Negros Oriental, Philippines</strong> - open to remote work & collaborations!</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- SKILLS -->
+<section class="skills" id="skills">
+    <div class="skills-inner">
+        <div class="section-header" data-animate="fadeUp">
+            <p class="section-tag">What I Know</p>
+            <h2 class="section-title">My <span class="highlight">Skills</span></h2>
+            <div class="title-deco"></div>
+        </div>
+        <div class="skills-two-col">
+            <div class="skills-bars" data-animate="fadeLeft">
+                <h3 class="skills-subtitle">Technical Proficiency</h3>
+                <div class="skill-item">
+                    <div class="skill-top">
+                        <span class="skill-icon">🐍</span>
+                        <span class="skill-name">Python</span>
+                        <span class="skill-pct">80%</span>
+                    </div>
+                    <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-top">
+                        <span class="skill-icon">🌐</span>
+                        <span class="skill-name">Django Framework</span>
+                        <span class="skill-pct">65%</span>
+                    </div>
+                    <div class="skill-bar"><div class="skill-fill" data-width="65"></div></div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-top">
+                        <span class="skill-icon">🎨</span>
+                        <span class="skill-name">HTML & CSS</span>
+                        <span class="skill-pct">78%</span>
+                    </div>
+                    <div class="skill-bar"><div class="skill-fill" data-width="78"></div></div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-top">
+                        <span class="skill-icon">⚡</span>
+                        <span class="skill-name">JavaScript</span>
+                        <span class="skill-pct">55%</span>
+                    </div>
+                    <div class="skill-bar"><div class="skill-fill" data-width="55"></div></div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-top">
+                        <span class="skill-icon">🗄️</span>
+                        <span class="skill-name">SQL / SQLite</span>
+                        <span class="skill-pct">60%</span>
+                    </div>
+                    <div class="skill-bar"><div class="skill-fill" data-width="60"></div></div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-top">
+                        <span class="skill-icon">🐙</span>
+                        <span class="skill-name">Git & GitHub</span>
+                        <span class="skill-pct">50%</span>
+                    </div>
+                    <div class="skill-bar"><div class="skill-fill" data-width="50"></div></div>
+                </div>
+            </div>
+            <div class="skills-tags-col" data-animate="fadeRight">
+                <h3 class="skills-subtitle">Tools & Technologies</h3>
+                <div class="tech-grid">
+                    <div class="tech-card"><span class="tc-icon">🐍</span><span>Python 3</span></div>
+                    <div class="tech-card"><span class="tc-icon">🌐</span><span>Django</span></div>
+                    <div class="tech-card"><span class="tc-icon">🗃️</span><span>SQLite</span></div>
+                    <div class="tech-card"><span class="tc-icon">🎨</span><span>HTML5</span></div>
+                    <div class="tech-card"><span class="tc-icon">💅</span><span>CSS3</span></div>
+                    <div class="tech-card"><span class="tc-icon">⚡</span><span>JavaScript</span></div>
+                    <div class="tech-card"><span class="tc-icon">🐙</span><span>Git</span></div>
+                    <div class="tech-card"><span class="tc-icon">🖊️</span><span>PyCharm</span></div>
+                    <div class="tech-card"><span class="tc-icon">📓</span><span>VS Code</span></div>
+                    <div class="tech-card"><span class="tc-icon">🔧</span><span>Bootstrap</span></div>
+                    <div class="tech-card"><span class="tc-icon">📋</span><span>Django ORM</span></div>
+                    <div class="tech-card"><span class="tc-icon">🧪</span><span>Debugging</span></div>
+                </div>
+                <div class="learning-now">
+                    <h4>🌱 Currently Learning</h4>
+                    <div class="learning-tags">
+                        <span>Django REST API</span>
+                        <span>PostgreSQL</span>
+                        <span>React.js</span>
+                        <span>Docker</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- PROJECTS -->
+<section class="projects" id="projects">
+    <div class="section-header" data-animate="fadeUp">
+        <p class="section-tag">What I've Built</p>
+        <h2 class="section-title">My <span class="highlight">Projects</span></h2>
+        <div class="title-deco"></div>
+    </div>
+    <div class="projects-grid">
+        <div class="project-card" data-animate="fadeUp" data-delay="0.1">
+            <div class="project-top">
+                <div class="project-emoji">🌐</div>
+                <div class="project-links">
+                    <span class="proj-tag">Django</span>
+                    <span class="proj-tag">Python</span>
+                </div>
+            </div>
+            <h3 class="project-title">Personal Portfolio Website</h3>
+            <p class="project-desc">This very portfolio - built from scratch with Django, featuring a contact form with database storage, animations, dark mode, and a responsive design.</p>
+            <div class="project-stack">
+                <span>Python</span><span>Django</span><span>HTML</span><span>CSS</span><span>JS</span>
+            </div>
+            <div class="project-footer">
+                <span class="proj-status live">● Live Project</span>
+            </div>
+        </div>
+
+        <div class="project-card" data-animate="fadeUp" data-delay="0.2">
+            <div class="project-top">
+                <div class="project-emoji">🐍</div>
+                <div class="project-links">
+                    <span class="proj-tag">Python</span>
+                    <span class="proj-tag">CLI</span>
+                </div>
+            </div>
+            <h3 class="project-title">Python Mini Projects</h3>
+            <p class="project-desc">A collection of Python scripts - calculator, number guessing game, to-do list, and data processing exercises from the GeeksforGeeks Python Skill Up course.</p>
+            <div class="project-stack">
+                <span>Python 3</span><span>OOP</span><span>File I/O</span>
+            </div>
+            <div class="project-footer">
+                <span class="proj-status learning">● Learning Project</span>
+            </div>
+        </div>
+
+        <div class="project-card" data-animate="fadeUp" data-delay="0.3">
+            <div class="project-top">
+                <div class="project-emoji">📝</div>
+                <div class="project-links">
+                    <span class="proj-tag">Django</span>
+                    <span class="proj-tag">CRUD</span>
+                </div>
+            </div>
+            <h3 class="project-title">Django Blog / CRUD App</h3>
+            <p class="project-desc">A full-featured blog application with user authentication, create/read/update/delete posts, and a clean responsive UI — built while learning Django basics.</p>
+            <div class="project-stack">
+                <span>Django</span><span>SQLite</span><span>Bootstrap</span><span>Auth</span>
+            </div>
+            <div class="project-footer">
+                <span class="proj-status in-progress">● In Progress</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- CERTIFICATIONS -->
+<section class="certs" id="certifications">
+    <div class="section-header" data-animate="fadeUp">
+        <p class="section-tag">Achievements</p>
+        <h2 class="section-title">Certifications &amp; <span class="highlight">Training</span></h2>
+        <div class="title-deco"></div>
+    </div>
+  <div class="cert-card featured" data-animate="fadeUp" data-delay="0.1">
+
+    <div class="cert-ribbon">✓ Completed</div>
+
+    <div class="cert-image">
+        <img src="{% static 'main/images/cert.jpg' %}" alt="Python Certificate">
+    </div>
+
+    <div class="cert-body">
+        <span class="cert-issuer">GeeksforGeeks × NationSkillUp</span>
+        <h3 class="cert-title">Python Skill Up</h3>
+        <p class="cert-desc">Successfully completed the Python Fundamentals online course...</p>
+
+        <div class="cert-skills">
+            <span>Python Basics</span><span>OOP</span><span>Data Structures</span><span>Functions</span>
+        </div>
+    </div>
+
+    <div class="cert-footer">
+        <span class="cert-badge">Online Certification</span>
+    </div>
+
+</div>
+
+</script>
+        <div class="cert-card" data-animate="fadeUp" data-delay="0.2">
+            <div class="cert-ribbon">🌱 In Progress</div>
+            <div class="cert-logo">🌐</div>
+            <div class="cert-body">
+                <span class="cert-issuer">Self-Directed Learning</span>
+                <h3 class="cert-title">Django Basics &amp; Web Development</h3>
+                <p class="cert-desc">Actively studying Django framework through official documentation and tutorials, building real web apps including this portfolio site.</p>
+                <div class="cert-skills">
+                    <span>Django MVT</span><span>URL Routing</span><span>ORM</span><span>Templates</span>
+                </div>
+            </div>
+            <div class="cert-footer">
+                <span class="cert-badge">Web Framework</span>
+            </div>
+        </div>
+
+        <div class="cert-card" data-animate="fadeUp" data-delay="0.3">
+            <div class="cert-ribbon">💻 Hands-On</div>
+            <div class="cert-logo">🐍</div>
+            <div class="cert-body">
+                <span class="cert-issuer">Practical Experience</span>
+                <h3 class="cert-title">Python Hands-On Coding</h3>
+                <p class="cert-desc">Applied Python skills through real coding exercises, mini-projects, and problem-solving challenges - bridging theory with practice.</p>
+                <div class="cert-skills">
+                    <span>Scripts</span><span>Algorithms</span><span>Debugging</span><span>Logic</span>
+                </div>
+            </div>
+            <div class="cert-footer">
+                <span class="cert-badge">Programming</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+    <div class="contact-inner">
+        <div class="contact-left" data-animate="fadeLeft">
+            <p class="section-tag">Let's Talk</p>
+            <h2 class="section-title">Get In <span class="highlight">Touch</span></h2>
+            <div class="title-deco"></div>
+            <p class="contact-desc">Whether you have a project idea, want to collaborate, need help with Python/Django, or just want to say hi - my inbox is always open! 💕</p>
+            <div class="contact-info">
+                <a href="mailto:cuizonritchemae06@gmail.com" class="contact-item">
+                    <div class="contact-icon">📧</div>
+                    <div>
+                        <span class="ci-label">Email</span>
+                        <span class="ci-value">cuizonritchemae06@gmail.com</span>
+                    </div>
+                </a>
+                <div class="contact-item">
+                    <div class="contact-icon">📍</div>
+                    <div>
+                        <span class="ci-label">Location</span>
+                        <span class="ci-value">Negros Oriental, Philippines</span>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <div class="contact-icon">🎓</div>
+                    <div>
+                        <span class="ci-label">University</span>
+                        <span class="ci-value">Negros Oriental State University</span>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <div class="contact-icon">⏰</div>
+                    <div>
+                        <span class="ci-label">Response Time</span>
+                        <span class="ci-value">Usually within 24 hours 💕</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="contact-right" data-animate="fadeRight">
+            {% if messages %}
+            <div class="messages-container">
+                {% for message in messages %}
+                <div class="alert {% if message.tags == 'error' %}alert-error{% else %}alert-success{% endif %}">
+                    {{ message }}
+                </div>
+                {% endfor %}
+            </div>
+            {% endif %}
+            <form class="contact-form" method="post" action="{% url 'contact' %}">
+                {% csrf_token %}
+                <div class="form-heading">
+                    <h3>Send me a message 💌</h3>
+                    <p>All fields are required</p>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="name">Your Name</label>
+                        <input type="text" id="name" name="name" placeholder="e.g. Maria Santos" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" placeholder="your@email.com" required>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="subject">Subject</label>
+                    <input type="text" id="subject" name="subject" placeholder="What's this about?" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="5" placeholder="Share your thoughts, ideas, or just say hello! 🌸" required></textarea>
+                </div>
+                <button type="submit" class="btn-primary full-width" id="submitBtn">
+                    <span class="btn-text">Send Message 💌</span>
+                    <span class="btn-loading" style="display:none">Sending... ✨</span>
+                </button>
+            </form>
+        </div>
+    </div>
+</section>
+
+<!-- BACK TO TOP -->
+<button class="back-to-top" id="backToTop" aria-label="Back to top" title="Back to top">↑</button>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <div class="footer-inner">
+        <div class="footer-brand">
+            <span class="brand-script">Ritche Mae</span>
+            <p>Python Developer · CS Student · NORSU</p>
+        </div>
+        <div class="footer-links">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </div>
+        <div class="footer-copy">
+            <p>Made with 💕 &amp; Python by Ritche Mae Cuizon &copy; 2026</p>
+            <p class="footer-tech">Built with Django </p>
+        </div>
+    </div>
+</footer>
+
+<script src="{% static 'main/js/main.js' %}"></script>
+</body>
+</html>

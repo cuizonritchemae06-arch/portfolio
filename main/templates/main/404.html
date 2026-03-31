@@ -1,0 +1,29 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>404 — Page Not Found | Ritche Mae Cuizon</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,400&family=DM+Sans:wght@400;500&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{% static 'main/css/style.css' %}">
+    <style>
+        .not-found{min-height:100vh;display:flex;align-items:center;justify-content:center;text-align:center;padding:2rem;background:linear-gradient(135deg,var(--pink-blush),var(--bg),var(--pink-pale));}
+        .nf-inner{max-width:500px;}
+        .nf-emoji{font-size:6rem;display:block;margin-bottom:1rem;animation:bounce2 2s ease-in-out infinite;}
+        @keyframes bounce2{0%,100%{transform:translateY(0)}50%{transform:translateY(-15px)}}
+        .nf-code{font-family:'Playfair Display',serif;font-size:6rem;font-weight:700;line-height:1;background:linear-gradient(135deg,var(--pink-main),var(--pink-deep));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;}
+        .nf-msg{font-size:1.2rem;color:var(--text-mid);margin:1rem 0 2rem;}
+    </style>
+</head>
+<body>
+<div class="not-found">
+    <div class="nf-inner">
+        <span class="nf-emoji">🌸</span>
+        <div class="nf-code">404</div>
+        <p class="nf-msg">Oops! This page got lost in the pixels 💕</p>
+        <a href="/" class="btn-primary">Take Me Home ✨</a>
+    </div>
+</div>
+</body>
+</html>
